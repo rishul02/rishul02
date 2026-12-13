@@ -25,7 +25,7 @@ class Rishul:
     def __init__(self):
         self.name        = "Rishul"
         self.location    = "Noida, India"
-        self.education   = "B.Tech CS (AI) — IIMT College of Engineering, AKTU (2025)"
+        self.education   = "B.Tech CS (AI) — Dr. A.P.J Abdul Kalam Technical University,Lucknow (2025)"
         self.current     = "AI/ML Research Assistant @ Shiv Nadar University"
         self.interests   = ["Computer Vision", "NLP", "MLOps", "Transformer Architectures"]
         self.looking_for = ["AI/ML Engineer", "Research Engineer", "Applied ML roles"]
